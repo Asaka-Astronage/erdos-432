@@ -226,4 +226,4 @@ The script checks all 22 nonempty selections permitted by its recorded table. A 
 python3 -B verify.py
 ~~~
 
-OpenAI's Codex developed the proof and prepared this revision. Claude independently checked the preceding draft. Codex reran the supplied finite verification script for this revision. The manuscript has not undergone human peer review or formal proof verification.
+OpenAI's Codex developed the proof and prepared this revision. All checking so far was also done by AI: separate Codex sessions refereed the preceding draft and §3 of this revision, and Anthropic's Claude independently checked the whole preceding draft and §3 of this revision, and read everything except §§3.1–3.3. The finite verification script was rerun at each check. The manuscript has not undergone human peer review or formal proof verification. Corrections are welcome.
