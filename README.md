@@ -44,3 +44,5 @@ Reproduce the finite check with `python3 -B verify.py` (standard library only).
 Searched: arXiv, GitHub (problem-number searches), the repositories of Lee and Davis, google-deepmind/formal-conjectures, teorth/erdosproblems, erdosproblemaday.com, the first page of conjectures.io/results, and the #432 forum thread on erdosproblems.com (one post, June 2026). Not searched or only partly searched: later pages of conjectures.io, vibemathed.com in full, MathOverflow, X.
 
 If you find an error or earlier work, please open an issue.
+
+[Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)
